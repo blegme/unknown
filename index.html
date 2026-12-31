@@ -1,14 +1,20 @@
 <html>
 <head>
-<title>ENTER UNKNOWN</title>
+<title>UNKNOWN</title>
 <head>
 <body>
 
-<h1>Enter Unknown:</h1>
-<p id="text">___</p>
+<p id="text">You shouldn't be seeing this.</p>
 <script>
-  const code = prompt("Enter Unknown:");
-  document.getElementById("text").textContent = code;
+  function code_check() {
+    const code = prompt("Enter Unknown:");
+    if (code === "Hello"){
+      document.getElementById("text").textContent = "Insert Text Here";
+    }
+    else{
+      code_check()
+    }
+  }
 </script>
 
 <body>
